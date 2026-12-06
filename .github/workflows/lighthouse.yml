@@ -16,7 +16,7 @@ jobs:
       # Preview runs standalone without api and DB: in-process mock, so the budget measures the UI, not prod data
       VITE_USE_MOCKS: '1'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
