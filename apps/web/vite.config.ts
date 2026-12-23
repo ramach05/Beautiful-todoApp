@@ -6,6 +6,8 @@ import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
+  // GitHub Pages serves the demo from the repository name
+  base: process.env.GITHUB_ACTIONS ? '/Beautiful-todoApp/' : '/',
   plugins: [
     tanstackRouter({
       target: 'react',
