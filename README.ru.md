@@ -16,6 +16,10 @@ OpenAPI. Авторизация, английская/русская локал�
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)](packages/config/tsconfig/base.json)
 [![Tests](https://img.shields.io/badge/tests-57%20Vitest%20%2B%2013%20Playwright-brightgreen)](#тестирование)
 [![Coverage](<https://img.shields.io/badge/coverage%20(lines)-web%2077%20%C2%B7%20api%2090%20%C2%B7%20shared%2093-blue>)](#тестирование)
+[![Демо](https://img.shields.io/badge/%D0%B4%D0%B5%D0%BC%D0%BE-%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C-brightgreen)](https://ramach05.github.io/Beautiful-todoApp/)
+
+**Живое демо:** [ramach05.github.io/Beautiful-todoApp](https://ramach05.github.io/Beautiful-todoApp/)
+Сборка на встроенных моках: вход уже выполнен под `demo@local.test`, задачи, порядок, фильтры и статистика работают без сервера и PostgreSQL. Список задач живет в памяти вкладки и обнуляется при перезагрузке.
 
 **Содержание**: [Экраны](#экраны) · [Инженерные решения](#инженерные-хайлайты) ·
 [Возможности](#возможности) · [Архитектура](#архитектура) · [Стек и почему](#стек--почему-именно-так) ·

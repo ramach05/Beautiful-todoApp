@@ -16,6 +16,10 @@ budgets.
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)](packages/config/tsconfig/base.json)
 [![Tests](https://img.shields.io/badge/tests-57%20Vitest%20%2B%2013%20Playwright-brightgreen)](#testing)
 [![Coverage](<https://img.shields.io/badge/coverage%20(lines)-web%2077%20%C2%B7%20api%2090%20%C2%B7%20shared%2093-blue>)](#testing)
+[![Live demo](https://img.shields.io/badge/demo-open-brightgreen)](https://ramach05.github.io/Beautiful-todoApp/)
+
+**Live demo:** [ramach05.github.io/Beautiful-todoApp](https://ramach05.github.io/Beautiful-todoApp/)
+Built on the in-process mocks: you are already signed in as `demo@local.test`, and todos, ordering, filters and stats work without the API and PostgreSQL. The list lives in the tab's memory and resets on reload.
 
 **Contents**: [Screens](#screens) · [Highlights](#engineering-highlights) ·
 [Features](#features) · [Architecture](#architecture) · [Stack & why](#stack--why) ·

@@ -6,6 +6,8 @@ import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
+  // Only the Pages deploy sets PAGES_BASE: CI previews and LHCI serve the build from the root
+  base: process.env.PAGES_BASE ?? '/',
   plugins: [
     tanstackRouter({
       target: 'react',
