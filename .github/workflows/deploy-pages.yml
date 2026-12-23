@@ -26,7 +26,7 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       # Demo build: the in-process oRPC mock answers instead of the Fastify API
-      - run: pnpm --filter @bt/web build
+      - run: pnpm turbo run build --filter=@bt/web
         env:
           VITE_USE_MOCKS: '1'
           PAGES_BASE: /Beautiful-todoApp/
