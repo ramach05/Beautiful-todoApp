@@ -29,6 +29,7 @@ jobs:
       - run: pnpm --filter @bt/web build
         env:
           VITE_USE_MOCKS: '1'
+          PAGES_BASE: /Beautiful-todoApp/
       - run: cp apps/web/dist/index.html apps/web/dist/404.html
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
