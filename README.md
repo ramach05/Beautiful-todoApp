@@ -277,7 +277,7 @@ Environment variables: `apps/api` — `DATABASE_URL`, `HOST`, `PORT`, `CORS_ORIG
 
 ## Trade-offs & why not X
 
-Not here on purpose. The scale is a pet project: one api instance, demo data, one user per tab;
+Not here on purpose. The scale is a portfolio project: one api instance, demo data, one user per tab;
 each point says why the chosen solution is sufficient and what would change my mind.
 
 - **Redis / external cache.** Sessions hit a Postgres index, server data is cached client-side by
