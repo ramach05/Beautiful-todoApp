@@ -1,5 +1,30 @@
 # Changelog
 
+## [1.1.0](https://github.com/ramach05/Beautiful-todoApp/compare/v1.0.0...v1.1.0) (2026-12-24)
+
+
+### Features
+
+* add static demo build for GitHub Pages ([930b51f](https://github.com/ramach05/Beautiful-todoApp/commit/930b51f9bb199f6ed05ac360a076c09d8cef591f))
+* static demo build for GitHub Pages ([3158a09](https://github.com/ramach05/Beautiful-todoApp/commit/3158a095e49eca043418ae39590c52fdbd7813d1))
+* static demo build for GitHub Pages ([#41](https://github.com/ramach05/Beautiful-todoApp/issues/41)) ([3158a09](https://github.com/ramach05/Beautiful-todoApp/commit/3158a095e49eca043418ae39590c52fdbd7813d1))
+* **web:** replace the favicon ([1e5bf2c](https://github.com/ramach05/Beautiful-todoApp/commit/1e5bf2cb78bfa42054d8faed675a606cfae8c475))
+* **web:** replace the favicon ([951d0ad](https://github.com/ramach05/Beautiful-todoApp/commit/951d0ad909914312b679bcf32ad6ffb9fb950891))
+* **web:** replace the favicon ([#45](https://github.com/ramach05/Beautiful-todoApp/issues/45)) ([1e5bf2c](https://github.com/ramach05/Beautiful-todoApp/commit/1e5bf2cb78bfa42054d8faed675a606cfae8c475))
+
+
+### Bug Fixes
+
+* apply the Pages base path only in the deploy workflow ([5eb6972](https://github.com/ramach05/Beautiful-todoApp/commit/5eb69723ce82c73f0a9ac766fbf84713480ee1db))
+* build workspace deps before the Pages deploy ([d270c23](https://github.com/ramach05/Beautiful-todoApp/commit/d270c235934021e2628558dbe6fa626ec4a292af))
+* build workspace deps before the Pages deploy ([91a50fe](https://github.com/ramach05/Beautiful-todoApp/commit/91a50fe72f9f0b294755b66d6d7d1205ac6c5e7c))
+* build workspace deps before the Pages deploy ([#43](https://github.com/ramach05/Beautiful-todoApp/issues/43)) ([d270c23](https://github.com/ramach05/Beautiful-todoApp/commit/d270c235934021e2628558dbe6fa626ec4a292af))
+
+
+### Reverts
+
+* restore the original project favicon ([#47](https://github.com/ramach05/Beautiful-todoApp/issues/47)) ([2c95757](https://github.com/ramach05/Beautiful-todoApp/commit/2c9575711a000931848b54ec8c90b488886503e2))
+
 ## 1.0.0 (2026-11-02)
 
 
