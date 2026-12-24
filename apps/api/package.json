@@ -40,7 +40,7 @@
   },
   "devDependencies": {
     "@bt/config": "workspace:*",
-    "@electric-sql/pglite": "^0.5.11",
+    "@electric-sql/pglite": "^0.6.0",
     "@orpc/client": "^1.16.1",
     "@types/node": "^24.19.2",
     "@types/pg": "^8.23.1",
